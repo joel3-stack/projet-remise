@@ -1,0 +1,16 @@
+
+{
+    "name": "joel/projet-remise",
+    "description": "Calculateur de remise de 10 pour cent",
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "classmap": [
+            "src/"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
